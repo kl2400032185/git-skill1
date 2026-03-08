@@ -1,1 +1,2 @@
 Git notes 
+- Bug fixed in version 1.1 
