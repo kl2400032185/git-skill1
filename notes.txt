@@ -1,5 +1,1 @@
-Git Learning Notes 
-================== 
-- Git tracks changes in files 
-- Staging prepares files for commit 
-- Bug fixed in version 1.1 
+Git notes 
